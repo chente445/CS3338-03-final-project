@@ -19,6 +19,5 @@ Planned reader workflow
 4. Open My Library, then select Bookmarks or Read Later to view or remove saved titles.
 5. Choose Sign Out when finished.
 Project documents
-- [User manual LaTeX source](docs/UserManual.tex)
 - [Software Design Document](docs/SDD.tex)
 - [Software Requirements Specification](docs/SRS.tex)
