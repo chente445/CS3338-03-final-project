@@ -41,3 +41,4 @@ The project is a simulation. These steps describe how readers would use the plan
 
 - [Software Design Document](docs/SDD.tex)
 - [Software Requirements Specification](docs/SRS.tex)
+- [Design Specification](docs/DesignSpec.tex)
