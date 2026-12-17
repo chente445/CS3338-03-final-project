@@ -43,3 +43,4 @@ The project is a simulation. These steps describe how readers would use the plan
 - [Software Requirements Specification](docs/SRS.tex)
 - [Design Specification](docs/DesignSpec.tex)
 - [Snapshot Objectives](docs/SnapshotObjectives.tex)
+- [Workflow Diagram](docs/WorkflowDiagram.md)
